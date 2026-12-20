@@ -138,7 +138,7 @@ jobs:
       # build on a musl host. On Alpine and the like it does not install via packslip:, but it
       # does via github:.
       - name: Publish packslip
-        uses: jdx/packslip@e0340e0c1d10c90a434de2b90f3a1ba345923564 # v1.11.4
+        uses: jdx/packslip@9c99dc0dc4b5607684826dfbb1ffbb1cb27f2041 # v1.12.1
         with:
           artifacts: dist/*.tar.gz dist/*.zip
           bin: clrnd
